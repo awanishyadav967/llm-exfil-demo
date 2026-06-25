@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<script>
+window.location.href = "/?q=" +
+    encodeURIComponent(
+        new URLSearchParams(window.location.search).get("q") || ""
+    );
+</script>
+</head>
+<body>
+Redirecting...
+</body>
+</html>
