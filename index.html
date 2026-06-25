@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Parameter Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .box {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+            background: #f8f8f8;
+            word-break: break-word;
+        }
+
+        code {
+            background: #eee;
+            padding: 2px 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>URL Parameter Demonstration</h1>
+
+<p>
+This page shows the value of the <code>q</code> parameter from the URL.
+</p>
+
+<div class="box">
+    <strong>Received q parameter:</strong>
+    <div id="output">No parameter supplied.</div>
+</div>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get("q");
+
+    if (q) {
+        document.getElementById("output").textContent = decodeURIComponent(q);
+    }
+</script>
+
+</body>
+</html>
